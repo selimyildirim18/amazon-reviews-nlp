@@ -1,0 +1,10 @@
+gensim
+matplotlib
+nltk
+numpy
+pandas
+pyLDAvis
+scikit-learn
+spacy
+torch
+wordcloud
